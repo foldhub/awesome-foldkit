@@ -454,7 +454,7 @@
     {
       "section": "ui",
       "repo": "Manzanita-Research/pleat",
-      "stars": 48,
+      "stars": 60,
       "monthly": 0,
       "pushedAt": "2026-11-30",
       "isArchived": false
@@ -967,7 +967,7 @@
     {
       "section": "apps",
       "repo": "MapleTechLabs/maple",
-      "stars": 2120,
+      "stars": 2153,
       "monthly": 0,
       "pushedAt": "2026-11-30",
       "isArchived": false
@@ -1536,7 +1536,7 @@
       "repo": "edmundmiller/edmundmiller.dev",
       "stars": 3,
       "monthly": 0,
-      "pushedAt": "2026-11-29",
+      "pushedAt": "2026-11-30",
       "isArchived": false
     },
     {
@@ -2080,7 +2080,7 @@
       "repo": "betalyra/effect-uai",
       "stars": 79,
       "monthly": 0,
-      "pushedAt": "2026-11-24",
+      "pushedAt": "2026-11-30",
       "isArchived": false
     },
     {
@@ -2323,7 +2323,7 @@
       "repo": "ShanesNotes/nightingale",
       "stars": 0,
       "monthly": 0,
-      "pushedAt": "2026-11-29",
+      "pushedAt": "2026-11-30",
       "isArchived": false
     },
     {
@@ -2624,7 +2624,7 @@
       "repo": "benday-client/benday-foldkit",
       "stars": 1,
       "monthly": 0,
-      "pushedAt": "2026-11-22",
+      "pushedAt": "2026-11-30",
       "isArchived": false
     },
     {
@@ -2691,6 +2691,145 @@
       "stars": 1,
       "monthly": 248,
       "pushedAt": "2026-11-12",
+      "isArchived": false
+    },
+    {
+      "section": "apps",
+      "repo": "dpeek/orumai",
+      "stars": 0,
+      "monthly": 0,
+      "pushedAt": "2026-11-30",
+      "isArchived": false
+    },
+    {
+      "section": "apps",
+      "repo": "kadencartwright/cf-lsm-db",
+      "stars": 0,
+      "monthly": 0,
+      "pushedAt": "2026-11-26",
+      "isArchived": false
+    },
+    {
+      "section": "apps",
+      "repo": "RuneTechnology/story",
+      "stars": 0,
+      "monthly": 0,
+      "pushedAt": "2026-11-28",
+      "isArchived": false
+    },
+    {
+      "section": "apps",
+      "repo": "kevinpeckham/ok-tuner-foldkit",
+      "url": "https://ok-tuner.vercel.app",
+      "stars": 0,
+      "monthly": 0,
+      "pushedAt": "2026-11-30",
+      "isArchived": false
+    },
+    {
+      "section": "apps",
+      "repo": "fyrkant/adventplanner",
+      "stars": 0,
+      "monthly": 0,
+      "pushedAt": "2026-11-29",
+      "isArchived": false
+    },
+    {
+      "section": "apps",
+      "repo": "jonstuebe/grow",
+      "stars": 0,
+      "monthly": 0,
+      "pushedAt": "2026-11-30",
+      "isArchived": false
+    },
+    {
+      "section": "apps",
+      "repo": "jordangarrison/bingo",
+      "stars": 0,
+      "monthly": 0,
+      "pushedAt": "2026-11-26",
+      "isArchived": false
+    },
+    {
+      "section": "apps",
+      "repo": "hwngtr/milestone-dapp",
+      "stars": 0,
+      "monthly": 0,
+      "pushedAt": "2026-11-30",
+      "isArchived": false
+    },
+    {
+      "section": "apps",
+      "repo": "sglyon/family-games",
+      "stars": 0,
+      "monthly": 0,
+      "pushedAt": "2026-11-30",
+      "isArchived": false
+    },
+    {
+      "section": "apps",
+      "repo": "blackmath88/mcp",
+      "stars": 0,
+      "monthly": 0,
+      "pushedAt": "2026-11-30",
+      "isArchived": false
+    },
+    {
+      "section": "apps",
+      "repo": "przytrzask/portfolio",
+      "stars": 0,
+      "monthly": 0,
+      "pushedAt": "2026-11-30",
+      "isArchived": false
+    },
+    {
+      "section": "apps",
+      "repo": "codybarr/mtg-life-counter",
+      "url": "https://mtg-life.codybarr.dev/",
+      "stars": 0,
+      "monthly": 0,
+      "pushedAt": "2026-11-26",
+      "isArchived": false
+    },
+    {
+      "section": "apps",
+      "repo": "mpsuesser/marcsuesser.com",
+      "url": "https://marcsuesser.com",
+      "stars": 0,
+      "monthly": 0,
+      "pushedAt": "2026-11-27",
+      "isArchived": false
+    },
+    {
+      "section": "ai",
+      "repo": "sakompella/stumble",
+      "stars": 0,
+      "monthly": 0,
+      "pushedAt": "2026-11-24",
+      "isArchived": false
+    },
+    {
+      "section": "ai",
+      "repo": "valentinyeo/chromescribe-ratstack",
+      "stars": 0,
+      "monthly": 0,
+      "pushedAt": "2026-11-28",
+      "isArchived": false
+    },
+    {
+      "section": "interop",
+      "repo": "Aniket-508/effectpress",
+      "stars": 26,
+      "monthly": 0,
+      "pushedAt": "2026-11-28",
+      "isArchived": false
+    },
+    {
+      "section": "interop",
+      "repo": "silk-lang/modules",
+      "stars": 0,
+      "monthly": 0,
+      "pushedAt": "2026-11-30",
       "isArchived": false
     }
   ]
