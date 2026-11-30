@@ -1942,6 +1942,94 @@ npm = ["@potion.run/paykit-admin"]
 name = "paykit-admin"
 description = "Foldkit operations console for managing a paykit deployment."
 
+[[project]]
+section = "apps"
+repo = "dpeek/orumai"
+description = "Orumai workspace with Foldkit web and browser-extension clients."
+
+[[project]]
+section = "apps"
+repo = "kadencartwright/cf-lsm-db"
+description = "Product-analytics and storefront workspace with Foldkit web clients and SVG chart views."
+
+[[project]]
+section = "apps"
+repo = "RuneTechnology/story"
+description = "Software factory with a Foldkit client and an Effect/Hono API."
+
+[[project]]
+section = "apps"
+repo = "kevinpeckham/ok-tuner-foldkit"
+url = "https://ok-tuner.vercel.app"
+description = "Chromatic browser instrument tuner with microphone pitch detection, multiple tunings, and accessible status announcements."
+
+[[project]]
+section = "apps"
+repo = "fyrkant/adventplanner"
+description = "Shared advent-calendar gift planner with a Foldkit client, Cloudflare Durable Object storage, and live updates."
+
+[[project]]
+section = "apps"
+repo = "jonstuebe/grow"
+description = "Savings-goal tracker with accounts, transfers, history, and a Foldkit client backed by a Cloudflare Durable Object."
+
+[[project]]
+section = "apps"
+repo = "jordangarrison/bingo"
+description = "Mobile-first 75-ball Bingo caller and live board with a Foldkit client and SQLite server."
+
+[[project]]
+section = "apps"
+repo = "hwngtr/milestone-dapp"
+description = "Escrow crowdfunding dApp with milestone releases, refunds, and a Foldkit web client."
+
+[[project]]
+section = "apps"
+repo = "sglyon/family-games"
+description = "Realtime family party games with a Foldkit client for a shared screen and players' phones."
+
+[[project]]
+section = "apps"
+repo = "blackmath88/mcp"
+description = "Interactive browser lab that explains MCP tool discovery and shows what each tool reaches."
+
+[[project]]
+section = "apps"
+repo = "przytrzask/portfolio"
+description = "Portfolio site and master record with prerendered Foldkit pages."
+
+[[project]]
+section = "apps"
+repo = "codybarr/mtg-life-counter"
+url = "https://mtg-life.codybarr.dev/"
+description = "Mobile-first Magic: The Gathering life counter for two to four players, built as a Foldkit PWA."
+
+[[project]]
+section = "apps"
+repo = "mpsuesser/marcsuesser.com"
+url = "https://marcsuesser.com"
+description = "Personal website with a Foldkit chatbox backed by a private Cloudflare R2 corpus."
+
+[[project]]
+section = "ai"
+repo = "sakompella/stumble"
+description = "Cloudflare-hosted coding-agent harness that tests, activates, and rolls back its own versions."
+
+[[project]]
+section = "ai"
+repo = "valentinyeo/chromescribe-ratstack"
+description = "Typed capability workspace exposing the same operation through a CLI, HTTP, MCP, and Foldkit web surfaces."
+
+[[project]]
+section = "interop"
+repo = "Aniket-508/effectpress"
+description = "Documentation site framework built with Foldkit and Effect."
+
+[[project]]
+section = "interop"
+repo = "silk-lang/modules"
+description = "Silk UI adapter for running Foldkit applications on a native UI tree."
+
 [[ignore]]
 match = [
   "refracts-systems/ritsei",
@@ -1950,4 +2038,17 @@ match = [
   "code-Crafter18/FoldKit",
   "5h1rU/foldkit-vs-react",
   "drglitchyphd/Foldkit-patches",
+  # No foldkit or @foldkit/* dependency; these are unrelated or use another UI stack.
+  "leaderiop/qadi",
+  "benschac/prddd",
+  "Oldleeo/oldlee-code",
+  "xinydev/t3code",
+  "Tehcnological/cmdeck",
+  "Poggen/fluid-effect-ui",
+  "igouss/folio-kanban-tea",
+  "heyshubhamsinha/foldkit-native",
+  "eersnington/rivet-palmon",
+  "eersnington/rivet-tiny-worlds",
+  # npm placeholder package; the valid GitHub repository is listed separately.
+  "effectpress",
 ]
