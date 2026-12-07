@@ -10,18 +10,6 @@
       "spikes/11-frameworks/foldkit/package.json"
     ]
   },
-  "aniket-508/effectpress": {
-    "firstSeen": "2026-11-30",
-    "verdict": "pending",
-    "manifests": [
-      "package.json",
-      "packages/ui/package.json",
-      "packages/effectpress/package.json",
-      "apps/docs/package.json",
-      "packages/mdx/package.json",
-      "packages/create-effectpress/template/package.json"
-    ]
-  },
   "beep-effect/beep-effect": {
     "firstSeen": "2026-11-09",
     "verdict": "rejected",
@@ -38,7 +26,7 @@
   },
   "benschac/prddd": {
     "firstSeen": "2026-11-30",
-    "verdict": "pending"
+    "verdict": "rejected"
   },
   "bespokeagentics/bespoke-agentics-cc-plugin": {
     "firstSeen": "2026-11-02",
@@ -48,8 +36,44 @@
     "firstSeen": "2026-10-22",
     "verdict": "rejected"
   },
-  "blackmath88/mcp": {
-    "firstSeen": "2026-11-30",
+  "blackmath88/alchemy-aperture": {
+    "firstSeen": "2026-12-07",
+    "verdict": "pending",
+    "manifests": [
+      "package.json"
+    ]
+  },
+  "blackmath88/alchemy-frame": {
+    "firstSeen": "2026-12-07",
+    "verdict": "pending",
+    "manifests": [
+      "browser/package.json"
+    ]
+  },
+  "blackmath88/blackboard-nextgenui": {
+    "firstSeen": "2026-12-07",
+    "verdict": "pending",
+    "manifests": [
+      "pilot/foldkit-workbench/package.json",
+      "research/generative-ui-01/lab/package.json"
+    ]
+  },
+  "blackmath88/foldkit-visual": {
+    "firstSeen": "2026-12-07",
+    "verdict": "pending",
+    "manifests": [
+      "package.json"
+    ]
+  },
+  "blackmath88/lil-beavrs": {
+    "firstSeen": "2026-12-07",
+    "verdict": "pending",
+    "manifests": [
+      "bounty-suite/package.json"
+    ]
+  },
+  "blackmath88/wishlist": {
+    "firstSeen": "2026-12-07",
     "verdict": "pending",
     "manifests": [
       "package.json"
@@ -78,6 +102,13 @@
       "conformance/upstream/foldkit-d21db423/examples/todo/package.json"
     ]
   },
+  "chan-software-services/intone_app": {
+    "firstSeen": "2026-12-07",
+    "verdict": "pending",
+    "manifests": [
+      "package.json"
+    ]
+  },
   "chindanainakub/olmo": {
     "firstSeen": "2026-10-26",
     "verdict": "rejected",
@@ -97,13 +128,6 @@
   "code-crafter18/foldkit": {
     "firstSeen": "2026-11-23",
     "verdict": "rejected"
-  },
-  "codybarr/mtg-life-counter": {
-    "firstSeen": "2026-11-30",
-    "verdict": "pending",
-    "manifests": [
-      "package.json"
-    ]
   },
   "dearlordylord/dalph": {
     "firstSeen": "2026-10-22",
@@ -131,15 +155,6 @@
     "firstSeen": "2026-11-02",
     "verdict": "rejected"
   },
-  "dpeek/orumai": {
-    "firstSeen": "2026-11-30",
-    "verdict": "pending",
-    "manifests": [
-      "packages/ui/package.json",
-      "apps/extension/package.json",
-      "apps/web/package.json"
-    ]
-  },
   "drglitchyphd/foldkit-patches": {
     "firstSeen": "2026-11-23",
     "verdict": "rejected"
@@ -152,13 +167,17 @@
     "firstSeen": "2026-10-22",
     "verdict": "rejected"
   },
+  "dyrits/curios": {
+    "firstSeen": "2026-12-07",
+    "verdict": "pending"
+  },
   "eersnington/rivet-palmon": {
     "firstSeen": "2026-11-30",
-    "verdict": "pending"
+    "verdict": "rejected"
   },
   "eersnington/rivet-tiny-worlds": {
     "firstSeen": "2026-11-30",
-    "verdict": "pending"
+    "verdict": "rejected"
   },
   "egonitida/egonitida": {
     "firstSeen": "2026-10-22",
@@ -200,13 +219,6 @@
     "firstSeen": "2026-10-22",
     "verdict": "rejected"
   },
-  "fyrkant/adventplanner": {
-    "firstSeen": "2026-11-30",
-    "verdict": "pending",
-    "manifests": [
-      "package.json"
-    ]
-  },
   "gaganref/confect": {
     "firstSeen": "2026-10-22",
     "verdict": "rejected",
@@ -220,7 +232,7 @@
   },
   "heyshubhamsinha/foldkit-native": {
     "firstSeen": "2026-11-30",
-    "verdict": "pending"
+    "verdict": "rejected"
   },
   "hugo/thisishugo.com": {
     "firstSeen": "2026-10-26",
@@ -229,16 +241,9 @@
       "package.json"
     ]
   },
-  "hwngtr/milestone-dapp": {
-    "firstSeen": "2026-11-30",
-    "verdict": "pending",
-    "manifests": [
-      "apps/web/package.json"
-    ]
-  },
   "igouss/folio-kanban-tea": {
     "firstSeen": "2026-11-30",
-    "verdict": "pending"
+    "verdict": "rejected"
   },
   "jigargosar/incubator": {
     "firstSeen": "2026-10-22",
@@ -273,15 +278,15 @@
       "foldkit/counter-example/package.json"
     ]
   },
-  "jonstuebe/grow": {
-    "firstSeen": "2026-11-30",
+  "joshborseth/joshflix": {
+    "firstSeen": "2026-12-07",
     "verdict": "pending",
     "manifests": [
-      "package.json"
+      "web/package.json"
     ]
   },
-  "jordangarrison/bingo": {
-    "firstSeen": "2026-11-30",
+  "joshka0/sotai": {
+    "firstSeen": "2026-12-07",
     "verdict": "pending",
     "manifests": [
       "package.json"
@@ -292,15 +297,6 @@
     "verdict": "rejected",
     "manifests": [
       "package.json"
-    ]
-  },
-  "kadencartwright/cf-lsm-db": {
-    "firstSeen": "2026-11-30",
-    "verdict": "pending",
-    "manifests": [
-      "packages/foldkit-viz/package.json",
-      "apps/shop-web/package.json",
-      "apps/insights-web/package.json"
     ]
   },
   "karyashaala/chatandcode": {
@@ -321,8 +317,8 @@
       "package.json"
     ]
   },
-  "kevinpeckham/ok-tuner-foldkit": {
-    "firstSeen": "2026-11-30",
+  "kevinpeckham/stem-shovel": {
+    "firstSeen": "2026-12-07",
     "verdict": "pending",
     "manifests": [
       "package.json"
@@ -341,7 +337,7 @@
   },
   "leaderiop/qadi": {
     "firstSeen": "2026-11-30",
-    "verdict": "pending"
+    "verdict": "rejected"
   },
   "leonitousconforti/tinyburg": {
     "firstSeen": "2026-10-22",
@@ -351,16 +347,17 @@
     "firstSeen": "2026-10-22",
     "verdict": "rejected"
   },
+  "limwa/dawn.academy": {
+    "firstSeen": "2026-12-07",
+    "verdict": "pending",
+    "manifests": [
+      "apps/web/package.json",
+      "apps/compromise-web/package.json"
+    ]
+  },
   "lvl0lvl/t3_bot": {
     "firstSeen": "2026-10-22",
     "verdict": "rejected"
-  },
-  "mpsuesser/marcsuesser.com": {
-    "firstSeen": "2026-11-30",
-    "verdict": "pending",
-    "manifests": [
-      "package.json"
-    ]
   },
   "mpsuesser/opencode-imagen": {
     "firstSeen": "2026-10-22",
@@ -389,6 +386,10 @@
     "firstSeen": "2026-11-16",
     "verdict": "rejected"
   },
+  "npm:@alecsibilia/ui-kit": {
+    "firstSeen": "2026-12-07",
+    "verdict": "pending"
+  },
   "npm:@gaganref/confect-foldkit": {
     "firstSeen": "2026-10-22",
     "verdict": "rejected"
@@ -408,6 +409,10 @@
   "npm:@gjermundgaraba-designs/simple-rat": {
     "firstSeen": "2026-10-22",
     "verdict": "rejected"
+  },
+  "npm:@jfalava/ui-effect-ui": {
+    "firstSeen": "2026-12-07",
+    "verdict": "pending"
   },
   "npm:@kestack/kabuki": {
     "firstSeen": "2026-10-22",
@@ -443,7 +448,7 @@
   },
   "oldleeo/oldlee-code": {
     "firstSeen": "2026-11-30",
-    "verdict": "pending"
+    "verdict": "rejected"
   },
   "peterje/foldui": {
     "firstSeen": "2026-10-22",
@@ -465,18 +470,18 @@
   },
   "poggen/fluid-effect-ui": {
     "firstSeen": "2026-11-30",
-    "verdict": "pending"
+    "verdict": "rejected"
   },
   "potti1234/wide-effect": {
     "firstSeen": "2026-10-22",
     "verdict": "rejected"
   },
-  "przytrzask/portfolio": {
-    "firstSeen": "2026-11-30",
+  "przytrzask/suunto-coach": {
+    "firstSeen": "2026-12-07",
     "verdict": "pending",
     "manifests": [
       "package.json",
-      "apps/site/package.json"
+      "apps/web/package.json"
     ]
   },
   "razmi0/foldkit-01": {
@@ -487,29 +492,23 @@
     "firstSeen": "2026-11-23",
     "verdict": "rejected"
   },
+  "refracts-systems/tumaata": {
+    "firstSeen": "2026-12-07",
+    "verdict": "pending"
+  },
+  "renshuaiyu20061207-beep/foldkit": {
+    "firstSeen": "2026-12-07",
+    "verdict": "pending"
+  },
   "rhino88/web-framework-comparison": {
     "firstSeen": "2026-10-26",
     "verdict": "rejected"
-  },
-  "runetechnology/story": {
-    "firstSeen": "2026-11-30",
-    "verdict": "pending",
-    "manifests": [
-      "src/client/package.json"
-    ]
   },
   "ryansolid/reactivescript": {
     "firstSeen": "2026-11-02",
     "verdict": "rejected",
     "manifests": [
       "eval/package.json"
-    ]
-  },
-  "sakompella/stumble": {
-    "firstSeen": "2026-11-30",
-    "verdict": "pending",
-    "manifests": [
-      "package.json"
     ]
   },
   "selfref/ae-code": {
@@ -520,27 +519,11 @@
     "firstSeen": "2026-11-02",
     "verdict": "rejected"
   },
-  "sglyon/family-games": {
-    "firstSeen": "2026-11-30",
-    "verdict": "pending",
-    "manifests": [
-      "package.json"
-    ]
-  },
   "silk-lang/docs": {
     "firstSeen": "2026-10-22",
     "verdict": "rejected",
     "manifests": [
       "package.json"
-    ]
-  },
-  "silk-lang/modules": {
-    "firstSeen": "2026-11-30",
-    "verdict": "pending",
-    "manifests": [
-      "silk-ui/modules/silkui/examples/foldkit/package.json",
-      "silk-ui/modules/js/examples/foldkit-counter/package.json",
-      "silk-ui/modules/js/packages/foldkit/package.json"
     ]
   },
   "simcity400/codegui": {
@@ -567,7 +550,7 @@
   },
   "tehcnological/cmdeck": {
     "firstSeen": "2026-11-30",
-    "verdict": "pending"
+    "verdict": "rejected"
   },
   "v3xando/awesome-foldkit": {
     "firstSeen": "2026-11-09",
@@ -577,12 +560,20 @@
     "firstSeen": "2026-11-09",
     "verdict": "rejected"
   },
-  "valentinyeo/chromescribe-ratstack": {
-    "firstSeen": "2026-11-30",
+  "valentinyeo/triage-web": {
+    "firstSeen": "2026-12-07",
     "verdict": "pending",
     "manifests": [
       "package.json",
-      "apps/web/package.json"
+      "apps/web/package.json",
+      "packages/motion/package.json"
+    ]
+  },
+  "web-dev-sam/caldr": {
+    "firstSeen": "2026-12-07",
+    "verdict": "pending",
+    "manifests": [
+      "frontend/package.json"
     ]
   },
   "web-infer/ax-distiller": {
@@ -594,7 +585,7 @@
   },
   "xinydev/t3code": {
     "firstSeen": "2026-11-30",
-    "verdict": "pending"
+    "verdict": "rejected"
   },
   "yangshun2005/t3code-cn": {
     "firstSeen": "2026-11-02",
