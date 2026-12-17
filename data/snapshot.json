@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-16",
+  "builtAt": "2026-12-17",
   "projects": [
     {
       "section": "start",
@@ -134,9 +134,9 @@
         "foldkit"
       ],
       "url": "https://www.npmjs.com/package/foldkit",
-      "stars": 1347,
+      "stars": 1348,
       "monthly": 495170,
-      "pushedAt": "2026-12-10",
+      "pushedAt": "2026-12-16",
       "isArchived": false
     },
     {
@@ -236,9 +236,9 @@
       "section": "fullstack",
       "repo": "alchemy-run/alchemy",
       "url": "https://github.com/alchemy-run/alchemy/tree/main/examples",
-      "stars": 2436,
+      "stars": 2437,
       "monthly": 0,
-      "pushedAt": "2026-12-15",
+      "pushedAt": "2026-12-17",
       "isArchived": false
     },
     {
@@ -446,7 +446,7 @@
       "section": "ui",
       "repo": "Potti1234/creaseui",
       "url": "https://creaseui.com",
-      "stars": 6,
+      "stars": 7,
       "monthly": 0,
       "pushedAt": "2026-12-09",
       "isArchived": false
@@ -454,7 +454,7 @@
     {
       "section": "ui",
       "repo": "Manzanita-Research/pleat",
-      "stars": 73,
+      "stars": 74,
       "monthly": 0,
       "pushedAt": "2026-12-16",
       "isArchived": false
@@ -785,7 +785,7 @@
       "url": "https://triplex.build",
       "stars": 14,
       "monthly": 0,
-      "pushedAt": "2026-12-10",
+      "pushedAt": "2026-12-16",
       "isArchived": false
     },
     {
@@ -819,7 +819,7 @@
       "repo": "pkallos/wan-monitor",
       "stars": 1,
       "monthly": 0,
-      "pushedAt": "2026-12-14",
+      "pushedAt": "2026-12-17",
       "isArchived": false
     },
     {
@@ -959,7 +959,7 @@
     {
       "section": "community",
       "repo": "Marve10s/awesome-effect",
-      "stars": 103,
+      "stars": 104,
       "monthly": 0,
       "pushedAt": "2026-12-07",
       "isArchived": false
@@ -967,9 +967,9 @@
     {
       "section": "apps",
       "repo": "MapleTechLabs/maple",
-      "stars": 2261,
+      "stars": 2260,
       "monthly": 0,
-      "pushedAt": "2026-12-16",
+      "pushedAt": "2026-12-17",
       "isArchived": false
     },
     {
@@ -1009,7 +1009,7 @@
       "repo": "bjacobso/forma",
       "stars": 7,
       "monthly": 0,
-      "pushedAt": "2026-12-16",
+      "pushedAt": "2026-12-17",
       "isArchived": false
     },
     {
@@ -1184,7 +1184,7 @@
       "repo": "joelhooks/rat-stack",
       "stars": 291,
       "monthly": 0,
-      "pushedAt": "2026-12-16",
+      "pushedAt": "2026-12-17",
       "isArchived": false
     },
     {
@@ -1200,7 +1200,7 @@
       "repo": "joelhooks/rat-king",
       "stars": 56,
       "monthly": 0,
-      "pushedAt": "2026-12-15",
+      "pushedAt": "2026-12-17",
       "isArchived": false
     },
     {
@@ -1208,7 +1208,7 @@
       "repo": "guidefari/here_hugo",
       "stars": 3,
       "monthly": 0,
-      "pushedAt": "2026-12-16",
+      "pushedAt": "2026-12-17",
       "isArchived": false
     },
     {
@@ -1384,7 +1384,7 @@
       "repo": "elianiva/quorum",
       "stars": 92,
       "monthly": 0,
-      "pushedAt": "2026-12-16",
+      "pushedAt": "2026-12-17",
       "isArchived": false
     },
     {
@@ -1416,7 +1416,6 @@
       "repo": "lambdasolver2/winning-is-a-bug-effect",
       "stars": 0,
       "monthly": 0,
-      "pushedAt": "2026-09-13",
       "isArchived": false
     },
     {
@@ -1535,7 +1534,7 @@
       "repo": "edmundmiller/edmundmiller.dev",
       "stars": 3,
       "monthly": 0,
-      "pushedAt": "2026-12-15",
+      "pushedAt": "2026-12-16",
       "isArchived": false
     },
     {
@@ -1635,7 +1634,7 @@
       "repo": "SolenesInc/attn",
       "stars": 4,
       "monthly": 0,
-      "pushedAt": "2026-12-16",
+      "pushedAt": "2026-12-17",
       "isArchived": false
     },
     {
@@ -1719,7 +1718,7 @@
       ],
       "stars": 0,
       "monthly": 250,
-      "pushedAt": "2026-12-03",
+      "pushedAt": "2026-12-17",
       "isArchived": false
     },
     {
@@ -1737,7 +1736,7 @@
       "section": "compare",
       "repo": "krausest/js-framework-benchmark",
       "url": "https://krausest.github.io/js-framework-benchmark/",
-      "stars": 7505,
+      "stars": 7503,
       "monthly": 0,
       "pushedAt": "2026-12-14",
       "isArchived": false
@@ -1782,7 +1781,7 @@
       "url": "https://smithers.sh",
       "stars": 469,
       "monthly": 0,
-      "pushedAt": "2026-12-16",
+      "pushedAt": "2026-12-17",
       "isArchived": false
     },
     {
@@ -1798,13 +1797,13 @@
       "repo": "Licitei/signature-kit",
       "stars": 15,
       "monthly": 0,
-      "pushedAt": "2026-12-16",
+      "pushedAt": "2026-12-17",
       "isArchived": false
     },
     {
       "section": "apps",
       "repo": "patrikduksin/cycling",
-      "stars": 12,
+      "stars": 13,
       "monthly": 0,
       "pushedAt": "2026-12-03",
       "isArchived": false
@@ -1826,7 +1825,7 @@
       "url": "https://puterminator.com",
       "stars": 3,
       "monthly": 0,
-      "pushedAt": "2026-12-16",
+      "pushedAt": "2026-12-17",
       "isArchived": false
     },
     {
@@ -1867,7 +1866,7 @@
       "repo": "engineersamuel/trellage",
       "stars": 0,
       "monthly": 0,
-      "pushedAt": "2026-12-15",
+      "pushedAt": "2026-12-17",
       "isArchived": false
     },
     {
@@ -1900,7 +1899,7 @@
       "url": "https://auth.taimei-code.com/",
       "stars": 0,
       "monthly": 0,
-      "pushedAt": "2026-12-16",
+      "pushedAt": "2026-12-17",
       "isArchived": false
     },
     {
@@ -2050,7 +2049,7 @@
       ],
       "stars": 2,
       "monthly": 178,
-      "pushedAt": "2026-12-16",
+      "pushedAt": "2026-12-17",
       "isArchived": false
     },
     {
@@ -2095,7 +2094,7 @@
       "repo": "timhanlon/fluid-functionalism-foldkit",
       "stars": 21,
       "monthly": 0,
-      "pushedAt": "2026-12-07",
+      "pushedAt": "2026-12-16",
       "isArchived": false
     },
     {
@@ -2143,7 +2142,7 @@
       "repo": "YasuakiOmokawa/taimei",
       "stars": 0,
       "monthly": 0,
-      "pushedAt": "2026-12-16",
+      "pushedAt": "2026-12-17",
       "isArchived": false
     },
     {
@@ -2202,7 +2201,7 @@
       "repo": "opsydyn/planetnik",
       "stars": 0,
       "monthly": 0,
-      "pushedAt": "2026-12-16",
+      "pushedAt": "2026-12-17",
       "isArchived": false
     },
     {
@@ -2218,7 +2217,7 @@
       "repo": "valentinyeo/sf-companion",
       "stars": 0,
       "monthly": 0,
-      "pushedAt": "2026-12-16",
+      "pushedAt": "2026-12-17",
       "isArchived": false
     },
     {
@@ -2234,7 +2233,7 @@
       "repo": "valentinyeo/calorie-mcp-proto",
       "stars": 0,
       "monthly": 0,
-      "pushedAt": "2026-12-16",
+      "pushedAt": "2026-12-17",
       "isArchived": false
     },
     {
@@ -2250,7 +2249,7 @@
       "repo": "hypertask-ai/docs-rs",
       "stars": 0,
       "monthly": 0,
-      "pushedAt": "2026-12-11",
+      "pushedAt": "2026-12-16",
       "isArchived": false
     },
     {
@@ -2258,7 +2257,7 @@
       "repo": "valentinyeo/pecunia-oss",
       "stars": 0,
       "monthly": 0,
-      "pushedAt": "2026-12-15",
+      "pushedAt": "2026-12-17",
       "isArchived": false
     },
     {
@@ -2298,7 +2297,6 @@
       "repo": "OnboardedInc/Triplex-db-experiments",
       "stars": 0,
       "monthly": 0,
-      "pushedAt": "2026-12-09",
       "isArchived": false
     },
     {
@@ -2306,7 +2304,7 @@
       "repo": "hypertask-ai/ai-chatbot-rs",
       "stars": 0,
       "monthly": 0,
-      "pushedAt": "2026-12-01",
+      "pushedAt": "2026-12-16",
       "isArchived": false
     },
     {
@@ -2322,7 +2320,7 @@
       "repo": "ShanesNotes/nightingale",
       "stars": 0,
       "monthly": 0,
-      "pushedAt": "2026-12-16",
+      "pushedAt": "2026-12-17",
       "isArchived": false
     },
     {
@@ -2378,7 +2376,7 @@
       "repo": "wenathlan/devthink",
       "stars": 2,
       "monthly": 0,
-      "pushedAt": "2026-12-03",
+      "pushedAt": "2026-12-17",
       "isArchived": false
     },
     {
@@ -2402,7 +2400,7 @@
       "repo": "Chan-Software-Services/agent-team",
       "stars": 0,
       "monthly": 0,
-      "pushedAt": "2026-12-16",
+      "pushedAt": "2026-12-17",
       "isArchived": false
     },
     {
@@ -2463,7 +2461,7 @@
       "repo": "craft-ts/craft-ts",
       "stars": 5,
       "monthly": 0,
-      "pushedAt": "2026-12-16",
+      "pushedAt": "2026-12-17",
       "isArchived": false
     },
     {
@@ -2631,7 +2629,7 @@
       "repo": "Reweavers/studio",
       "stars": 0,
       "monthly": 0,
-      "pushedAt": "2026-12-13",
+      "pushedAt": "2026-12-16",
       "isArchived": false
     },
     {
@@ -2677,7 +2675,7 @@
       ],
       "stars": 16,
       "monthly": 2991,
-      "pushedAt": "2026-12-15",
+      "pushedAt": "2026-12-17",
       "isArchived": false
     },
     {
@@ -2696,7 +2694,7 @@
       "repo": "dpeek/orumai",
       "stars": 0,
       "monthly": 0,
-      "pushedAt": "2026-12-16",
+      "pushedAt": "2026-12-17",
       "isArchived": false
     },
     {
@@ -2777,7 +2775,7 @@
       "repo": "przytrzask/portfolio",
       "stars": 0,
       "monthly": 0,
-      "pushedAt": "2026-12-12",
+      "pushedAt": "2026-12-17",
       "isArchived": false
     },
     {
@@ -2827,7 +2825,7 @@
       "repo": "silk-lang/modules",
       "stars": 0,
       "monthly": 0,
-      "pushedAt": "2026-12-07",
+      "pushedAt": "2026-12-16",
       "isArchived": false
     }
   ]
