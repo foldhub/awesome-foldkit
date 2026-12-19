@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-18",
+  "builtAt": "2026-12-19",
   "projects": [
     {
       "section": "start",
@@ -135,7 +135,7 @@
       ],
       "url": "https://www.npmjs.com/package/foldkit",
       "stars": 1348,
-      "monthly": 482044,
+      "monthly": 445989,
       "pushedAt": "2026-12-16",
       "isArchived": false
     },
@@ -145,7 +145,7 @@
         "@foldkit/ui"
       ],
       "stars": 0,
-      "monthly": 247908,
+      "monthly": 231802,
       "isArchived": false
     },
     {
@@ -154,7 +154,7 @@
         "create-foldkit-app"
       ],
       "stars": 0,
-      "monthly": 11770,
+      "monthly": 10041,
       "isArchived": false
     },
     {
@@ -163,7 +163,7 @@
         "@foldkit/vite-plugin"
       ],
       "stars": 0,
-      "monthly": 261317,
+      "monthly": 242970,
       "isArchived": false
     },
     {
@@ -172,7 +172,7 @@
         "@foldkit/devtools"
       ],
       "stars": 0,
-      "monthly": 116375,
+      "monthly": 106464,
       "isArchived": false
     },
     {
@@ -181,7 +181,7 @@
         "@foldkit/devtools-mcp"
       ],
       "stars": 0,
-      "monthly": 73359,
+      "monthly": 64620,
       "isArchived": false
     },
     {
@@ -190,7 +190,7 @@
         "@foldkit/oxlint-plugin"
       ],
       "stars": 0,
-      "monthly": 132467,
+      "monthly": 121197,
       "isArchived": false
     },
     {
@@ -199,7 +199,7 @@
         "@foldkit/markdown"
       ],
       "stars": 0,
-      "monthly": 44317,
+      "monthly": 37604,
       "isArchived": false
     },
     {
@@ -236,9 +236,9 @@
       "section": "fullstack",
       "repo": "alchemy-run/alchemy",
       "url": "https://github.com/alchemy-run/alchemy/tree/main/examples",
-      "stars": 2445,
+      "stars": 2449,
       "monthly": 0,
-      "pushedAt": "2026-12-18",
+      "pushedAt": "2026-12-19",
       "isArchived": false
     },
     {
@@ -248,7 +248,7 @@
         "@confect/foldkit"
       ],
       "stars": 397,
-      "monthly": 8099,
+      "monthly": 7691,
       "pushedAt": "2026-12-15",
       "isArchived": false
     },
@@ -282,7 +282,7 @@
         "create-foldkit-alchemy-app"
       ],
       "stars": 0,
-      "monthly": 96,
+      "monthly": 101,
       "isArchived": false
     },
     {
@@ -334,7 +334,7 @@
         "@foldworks/form-builder"
       ],
       "stars": 21,
-      "monthly": 800,
+      "monthly": 810,
       "pushedAt": "2026-12-05",
       "isArchived": false
     },
@@ -353,7 +353,7 @@
         "@foldstryx/foldkit"
       ],
       "stars": 3,
-      "monthly": 129,
+      "monthly": 145,
       "pushedAt": "2026-08-26",
       "isArchived": false
     },
@@ -366,7 +366,7 @@
         "foldkit-sidenav"
       ],
       "stars": 1,
-      "monthly": 91,
+      "monthly": 90,
       "pushedAt": "2026-09-24",
       "isArchived": false
     },
@@ -408,8 +408,8 @@
         "@opsydyn/foldkit-viz"
       ],
       "stars": 2,
-      "monthly": 9697,
-      "pushedAt": "2026-12-17",
+      "monthly": 9817,
+      "pushedAt": "2026-12-19",
       "isArchived": false
     },
     {
@@ -419,7 +419,7 @@
         "foldkit-lucide-icons"
       ],
       "stars": 0,
-      "monthly": 65,
+      "monthly": 71,
       "pushedAt": "2026-07-21",
       "isArchived": false
     },
@@ -438,8 +438,8 @@
         "@djgrant/classy-foldkit"
       ],
       "stars": 2,
-      "monthly": 56,
-      "pushedAt": "2026-10-27",
+      "monthly": 62,
+      "pushedAt": "2026-12-19",
       "isArchived": false
     },
     {
@@ -464,7 +464,7 @@
       "repo": "planetaryescape/foldkit-mde",
       "stars": 1,
       "monthly": 0,
-      "pushedAt": "2026-12-13",
+      "pushedAt": "2026-12-19",
       "isArchived": false
     },
     {
@@ -476,8 +476,8 @@
         "foldkit-agent-mcp"
       ],
       "stars": 43,
-      "monthly": 4461,
-      "pushedAt": "2026-12-16",
+      "monthly": 4290,
+      "pushedAt": "2026-12-19",
       "isArchived": false
     },
     {
@@ -487,7 +487,7 @@
         "effect-webmcp"
       ],
       "stars": 0,
-      "monthly": 76,
+      "monthly": 84,
       "pushedAt": "2026-09-17",
       "isArchived": false
     },
@@ -498,7 +498,7 @@
         "creasekit"
       ],
       "stars": 3,
-      "monthly": 105,
+      "monthly": 118,
       "pushedAt": "2026-09-12",
       "isArchived": false
     },
@@ -555,7 +555,7 @@
       ],
       "url": "https://github.com/opsydyn/fold-kit-experiments",
       "stars": 0,
-      "monthly": 3480,
+      "monthly": 3538,
       "isArchived": false
     },
     {
@@ -567,7 +567,7 @@
         "create-foldocs"
       ],
       "stars": 27,
-      "monthly": 302,
+      "monthly": 333,
       "pushedAt": "2026-11-28",
       "isArchived": false
     },
@@ -578,7 +578,7 @@
         "@causeeffect/foldkit-jsx"
       ],
       "stars": 5,
-      "monthly": 72,
+      "monthly": 74,
       "pushedAt": "2026-10-02",
       "isArchived": false
     },
@@ -748,7 +748,7 @@
         "effect-inspect"
       ],
       "stars": 27,
-      "monthly": 115,
+      "monthly": 120,
       "pushedAt": "2026-10-07",
       "isArchived": false
     },
@@ -958,7 +958,7 @@
     {
       "section": "community",
       "repo": "Marve10s/awesome-effect",
-      "stars": 105,
+      "stars": 106,
       "monthly": 0,
       "pushedAt": "2026-12-17",
       "isArchived": false
@@ -968,7 +968,7 @@
       "repo": "MapleTechLabs/maple",
       "stars": 2260,
       "monthly": 0,
-      "pushedAt": "2026-12-18",
+      "pushedAt": "2026-12-19",
       "isArchived": false
     },
     {
@@ -976,7 +976,7 @@
       "repo": "MapleTechLabs/hazel",
       "stars": 764,
       "monthly": 0,
-      "pushedAt": "2026-12-17",
+      "pushedAt": "2026-12-19",
       "isArchived": false
     },
     {
@@ -1008,7 +1008,7 @@
       "repo": "bjacobso/forma",
       "stars": 7,
       "monthly": 0,
-      "pushedAt": "2026-12-18",
+      "pushedAt": "2026-12-19",
       "isArchived": false
     },
     {
@@ -1135,7 +1135,7 @@
       "repo": "NickSuomi/heron",
       "stars": 0,
       "monthly": 0,
-      "pushedAt": "2026-12-11",
+      "pushedAt": "2026-12-18",
       "isArchived": false
     },
     {
@@ -1181,9 +1181,9 @@
     {
       "section": "fullstack",
       "repo": "joelhooks/rat-stack",
-      "stars": 294,
+      "stars": 296,
       "monthly": 0,
-      "pushedAt": "2026-12-18",
+      "pushedAt": "2026-12-19",
       "isArchived": false
     },
     {
@@ -1199,7 +1199,7 @@
       "repo": "joelhooks/rat-king",
       "stars": 56,
       "monthly": 0,
-      "pushedAt": "2026-12-18",
+      "pushedAt": "2026-12-19",
       "isArchived": false
     },
     {
@@ -1381,9 +1381,9 @@
     {
       "section": "apps",
       "repo": "elianiva/quorum",
-      "stars": 92,
+      "stars": 93,
       "monthly": 0,
-      "pushedAt": "2026-12-18",
+      "pushedAt": "2026-12-19",
       "isArchived": false
     },
     {
@@ -1533,7 +1533,7 @@
       "repo": "edmundmiller/edmundmiller.dev",
       "stars": 3,
       "monthly": 0,
-      "pushedAt": "2026-12-18",
+      "pushedAt": "2026-12-19",
       "isArchived": false
     },
     {
@@ -1566,7 +1566,7 @@
         "@plana-solutions/agent-interface"
       ],
       "stars": 0,
-      "monthly": 287,
+      "monthly": 311,
       "isArchived": false
     },
     {
@@ -1618,7 +1618,7 @@
       "url": "https://streamsy.dev",
       "stars": 6,
       "monthly": 0,
-      "pushedAt": "2026-12-14",
+      "pushedAt": "2026-12-19",
       "isArchived": false
     },
     {
@@ -1633,7 +1633,7 @@
       "repo": "SolenesInc/attn",
       "stars": 4,
       "monthly": 0,
-      "pushedAt": "2026-12-18",
+      "pushedAt": "2026-12-19",
       "isArchived": false
     },
     {
@@ -1716,7 +1716,7 @@
         "@gjermundgaraba/pixel-paper"
       ],
       "stars": 0,
-      "monthly": 260,
+      "monthly": 279,
       "pushedAt": "2026-12-17",
       "isArchived": false
     },
@@ -1727,7 +1727,7 @@
         "@tsukuri/flow"
       ],
       "stars": 0,
-      "monthly": 96,
+      "monthly": 107,
       "pushedAt": "2026-10-30",
       "isArchived": false
     },
@@ -1778,9 +1778,9 @@
       "section": "ai",
       "repo": "smithersai/smithers",
       "url": "https://smithers.sh",
-      "stars": 470,
+      "stars": 471,
       "monthly": 0,
-      "pushedAt": "2026-12-18",
+      "pushedAt": "2026-12-19",
       "isArchived": false
     },
     {
@@ -1814,7 +1814,7 @@
         "claude-do-it"
       ],
       "stars": 5,
-      "monthly": 365,
+      "monthly": 356,
       "pushedAt": "2026-11-16",
       "isArchived": false
     },
@@ -1824,7 +1824,7 @@
       "url": "https://puterminator.com",
       "stars": 3,
       "monthly": 0,
-      "pushedAt": "2026-12-18",
+      "pushedAt": "2026-12-19",
       "isArchived": false
     },
     {
@@ -1865,7 +1865,7 @@
       "repo": "engineersamuel/trellage",
       "stars": 0,
       "monthly": 0,
-      "pushedAt": "2026-12-17",
+      "pushedAt": "2026-12-18",
       "isArchived": false
     },
     {
@@ -1898,7 +1898,7 @@
       "url": "https://auth.taimei-code.com/",
       "stars": 0,
       "monthly": 0,
-      "pushedAt": "2026-12-18",
+      "pushedAt": "2026-12-19",
       "isArchived": false
     },
     {
@@ -1910,7 +1910,7 @@
         "create-hyper-effect"
       ],
       "stars": 0,
-      "monthly": 1772,
+      "monthly": 1396,
       "pushedAt": "2026-12-09",
       "isArchived": false
     },
@@ -2021,7 +2021,7 @@
       ],
       "url": "https://foldkit-openui-playground.knownasilya.workers.dev",
       "stars": 2,
-      "monthly": 136,
+      "monthly": 139,
       "pushedAt": "2026-12-10",
       "isArchived": false
     },
@@ -2047,7 +2047,7 @@
         "@arcadekit/foldkit"
       ],
       "stars": 2,
-      "monthly": 187,
+      "monthly": 197,
       "pushedAt": "2026-12-18",
       "isArchived": false
     },
@@ -2060,7 +2060,7 @@
       ],
       "url": "https://kit.kuturlabs.com",
       "stars": 1,
-      "monthly": 408,
+      "monthly": 599,
       "pushedAt": "2026-12-18",
       "isArchived": false
     },
@@ -2069,13 +2069,13 @@
       "repo": "solidjs/reactivescript",
       "stars": 152,
       "monthly": 0,
-      "pushedAt": "2026-12-05",
+      "pushedAt": "2026-12-19",
       "isArchived": false
     },
     {
       "section": "ai",
       "repo": "betalyra/effect-uai",
-      "stars": 81,
+      "stars": 82,
       "monthly": 0,
       "pushedAt": "2026-12-16",
       "isArchived": false
@@ -2101,7 +2101,7 @@
       "repo": "joshborseth/music",
       "stars": 0,
       "monthly": 0,
-      "pushedAt": "2026-12-13",
+      "pushedAt": "2026-12-19",
       "isArchived": false
     },
     {
@@ -2167,7 +2167,7 @@
         "@fllstck/foldkit-flow"
       ],
       "stars": 0,
-      "monthly": 168,
+      "monthly": 178,
       "pushedAt": "2026-11-12",
       "isArchived": false
     },
@@ -2216,7 +2216,7 @@
       "repo": "valentinyeo/sf-companion",
       "stars": 0,
       "monthly": 0,
-      "pushedAt": "2026-12-18",
+      "pushedAt": "2026-12-19",
       "isArchived": false
     },
     {
@@ -2232,7 +2232,7 @@
       "repo": "valentinyeo/calorie-mcp-proto",
       "stars": 0,
       "monthly": 0,
-      "pushedAt": "2026-12-18",
+      "pushedAt": "2026-12-19",
       "isArchived": false
     },
     {
@@ -2319,7 +2319,7 @@
       "repo": "ShanesNotes/nightingale",
       "stars": 0,
       "monthly": 0,
-      "pushedAt": "2026-12-18",
+      "pushedAt": "2026-12-19",
       "isArchived": false
     },
     {
@@ -2427,7 +2427,7 @@
         "@silkui/foldkit"
       ],
       "stars": 3,
-      "monthly": 2611,
+      "monthly": 1865,
       "pushedAt": "2026-11-26",
       "isArchived": false
     },
@@ -2460,7 +2460,7 @@
       "repo": "craft-ts/craft-ts",
       "stars": 5,
       "monthly": 0,
-      "pushedAt": "2026-12-18",
+      "pushedAt": "2026-12-19",
       "isArchived": false
     },
     {
@@ -2532,7 +2532,7 @@
       "repo": "push-based/virtual-office-notifier",
       "stars": 0,
       "monthly": 0,
-      "pushedAt": "2026-11-22",
+      "pushedAt": "2026-12-18",
       "isArchived": false
     },
     {
@@ -2628,7 +2628,7 @@
       "repo": "Reweavers/studio",
       "stars": 0,
       "monthly": 0,
-      "pushedAt": "2026-12-16",
+      "pushedAt": "2026-12-18",
       "isArchived": false
     },
     {
@@ -2653,7 +2653,7 @@
         "@siebix/create-effect"
       ],
       "stars": 0,
-      "monthly": 1420,
+      "monthly": 574,
       "pushedAt": "2026-11-27",
       "isArchived": false
     },
@@ -2663,7 +2663,7 @@
         "@eloxiv/client"
       ],
       "stars": 0,
-      "monthly": 4558,
+      "monthly": 5672,
       "isArchived": false
     },
     {
@@ -2673,8 +2673,8 @@
         "@wardic/foldkit"
       ],
       "stars": 16,
-      "monthly": 3027,
-      "pushedAt": "2026-12-18",
+      "monthly": 3060,
+      "pushedAt": "2026-12-19",
       "isArchived": false
     },
     {
@@ -2684,7 +2684,7 @@
         "@potion.run/paykit-admin"
       ],
       "stars": 1,
-      "monthly": 85,
+      "monthly": 91,
       "pushedAt": "2026-12-16",
       "isArchived": false
     },
