@@ -58,6 +58,8 @@
     "firstSeen": "2026-12-07",
     "verdict": "pending",
     "manifests": [
+      "pilot/teenage-wasteboard/package.json",
+      "research/surround-16/matrix-proof/package.json",
       "pilot/foldkit-workbench/package.json",
       "research/generative-ui-01/lab/package.json"
     ]
@@ -107,6 +109,10 @@
   "boozedog/smoovdeck": {
     "firstSeen": "2026-10-22",
     "verdict": "rejected"
+  },
+  "budisusanto911/foldkit_kmp": {
+    "firstSeen": "2026-12-21",
+    "verdict": "pending"
   },
   "cameronapak/melos-next": {
     "firstSeen": "2026-10-22",
@@ -293,6 +299,20 @@
     "verdict": "pending",
     "manifests": [
       "package.json"
+    ]
+  },
+  "hwngtr/nom-ocr-course-site": {
+    "firstSeen": "2026-12-21",
+    "verdict": "pending",
+    "manifests": [
+      "package.json"
+    ]
+  },
+  "igouss/alchemy-domain-test-rs": {
+    "firstSeen": "2026-12-21",
+    "verdict": "pending",
+    "manifests": [
+      "conformance/package.json"
     ]
   },
   "igouss/folio-kanban-tea": {
@@ -573,6 +593,14 @@
   "rhino88/web-framework-comparison": {
     "firstSeen": "2026-10-26",
     "verdict": "rejected"
+  },
+  "ricardocasares/robotina": {
+    "firstSeen": "2026-12-21",
+    "verdict": "pending",
+    "manifests": [
+      "apps/design/package.json",
+      "apps/web/package.json"
+    ]
   },
   "ryansolid/reactivescript": {
     "firstSeen": "2026-11-02",
