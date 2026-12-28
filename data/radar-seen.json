@@ -99,6 +99,13 @@
       "package.json"
     ]
   },
+  "blackmath88/slaves-to-ai": {
+    "firstSeen": "2026-12-28",
+    "verdict": "pending",
+    "manifests": [
+      "package.json"
+    ]
+  },
   "blackmath88/wishlist": {
     "firstSeen": "2026-12-07",
     "verdict": "pending",
@@ -263,6 +270,13 @@
     "verdict": "rejected",
     "manifests": [
       "packages/foldkit/package.json"
+    ]
+  },
+  "get-brickkit/wakebird": {
+    "firstSeen": "2026-12-28",
+    "verdict": "pending",
+    "manifests": [
+      "package.json"
     ]
   },
   "goat-si/goat": {
@@ -476,6 +490,10 @@
     "firstSeen": "2026-12-07",
     "verdict": "pending"
   },
+  "npm:@doeixd/uivm-dom": {
+    "firstSeen": "2026-12-28",
+    "verdict": "pending"
+  },
   "npm:@gaganref/confect-foldkit": {
     "firstSeen": "2026-10-22",
     "verdict": "rejected"
@@ -602,6 +620,10 @@
       "apps/web/package.json"
     ]
   },
+  "rockface-dev/shipdiff": {
+    "firstSeen": "2026-12-28",
+    "verdict": "pending"
+  },
   "ryansolid/reactivescript": {
     "firstSeen": "2026-11-02",
     "verdict": "rejected",
@@ -626,6 +648,13 @@
   },
   "silvabyte/audetictakes": {
     "firstSeen": "2026-12-15",
+    "verdict": "pending",
+    "manifests": [
+      "package.json"
+    ]
+  },
+  "silvabyte/audetictapes": {
+    "firstSeen": "2026-12-28",
     "verdict": "pending",
     "manifests": [
       "package.json"
@@ -668,6 +697,10 @@
     "firstSeen": "2026-11-30",
     "verdict": "rejected"
   },
+  "thegradespace/gradespace-ide": {
+    "firstSeen": "2026-12-28",
+    "verdict": "pending"
+  },
   "upsidedly/me-code": {
     "firstSeen": "2026-12-15",
     "verdict": "pending"
@@ -679,6 +712,14 @@
   "v3xando/v3xando.github.io": {
     "firstSeen": "2026-11-09",
     "verdict": "rejected"
+  },
+  "valentinyeo/screencast2-web-rs": {
+    "firstSeen": "2026-12-28",
+    "verdict": "pending",
+    "manifests": [
+      "package.json",
+      "apps/web/package.json"
+    ]
   },
   "valentinyeo/triage-web": {
     "firstSeen": "2026-12-07",
